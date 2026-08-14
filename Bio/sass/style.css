@@ -78,7 +78,8 @@
   width: 220px;
   height: 120px;
   border-radius: 12px;
-  background-image: url("../img/bannerTask.png");
+  border: 1px solid #e8e8e8;
+  background-image: url("../img/biooBookez.png");
   background-size: cover;
   background-position: center;
 }
@@ -124,7 +125,7 @@
     width: 170px;
     height: 98px;
     border-radius: 12px;
-    background-image: url("../img/bannerTask.png");
+    background-image: url("../img/biooBookez.png");
     background-size: cover;
     background-position: center;
   }
@@ -174,7 +175,7 @@
     width: 160px;
     height: 90px;
     border-radius: 12px;
-    background-image: url("../img/bannerTask.png");
+    background-image: url("../img/biooBookez.png");
     background-size: cover;
     background-position: center;
   }
@@ -251,8 +252,7 @@ h3 {
   border-radius: 6px;
   border: 0.8px solid rgba(255, 255, 255, 0.35);
   background: rgba(255, 255, 255, 0.24);
-  -webkit-backdrop-filter: blur(2px);
-          backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
   letter-spacing: 0px;
 }
 
