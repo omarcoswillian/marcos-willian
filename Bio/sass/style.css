@@ -78,7 +78,7 @@
   width: 220px;
   height: 120px;
   border-radius: 12px;
-  border: 1px solid #e8e8e8;
+  border: 1px solid rgba(193, 193, 193, 0.1803921569);
   background-image: url("../img/biooBookez.png");
   background-size: cover;
   background-position: center;
@@ -210,7 +210,7 @@ h3 {
   width: 100%;
   max-width: 48%;
   height: 350px;
-  background-image: url("../img/formagios.webp");
+  background-image: url("../img/blogluh.webp");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -234,7 +234,7 @@ h3 {
   width: 100%;
   max-width: 48%;
   height: 350px;
-  background-image: url("../img/evo.webp");
+  background-image: url("../img/wevyflow2.webp");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
